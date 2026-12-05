@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-04 19:43 KST",
+ "updated": "2026-12-05 11:58 KST",
  "assets": {
   "BTC": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "spot": 52760.890625,
-   "lev": 7.2,
-   "spot_chg": -11.74,
-   "lev_chg": -24.25,
-   "count": 572
+   "lev": 6.16,
+   "spot_chg": 0.0,
+   "lev_chg": -14.44,
+   "count": 573
   },
   "ETH": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "spot": 1610.954956,
-   "lev": 10.12,
-   "spot_chg": -3.68,
-   "lev_chg": -6.99,
-   "count": 572
+   "lev": 9.14,
+   "spot_chg": 0.0,
+   "lev_chg": -9.68,
+   "count": 573
   },
   "SOL": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "spot": 68.79464,
-   "lev": 23.04,
-   "spot_chg": -5.06,
-   "lev_chg": -11.76,
-   "count": 423
+   "lev": 19.03,
+   "spot_chg": 0.0,
+   "lev_chg": -17.4,
+   "count": 424
   },
   "XRP": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "spot": 0.850717,
-   "lev": 10.23,
-   "spot_chg": -9.42,
-   "lev_chg": -18.16,
-   "count": 410
+   "lev": 8.28,
+   "spot_chg": 0.0,
+   "lev_chg": -19.06,
+   "count": 411
   }
  }
 }
